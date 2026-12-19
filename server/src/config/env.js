@@ -11,7 +11,7 @@ const UPLOAD_DIR = process.env.UPLOAD_DIR
 
 module.exports = {
   PORT: parseInt(process.env.PORT || '5050', 10),
-  MONGO_URI: process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/evidencechain',
+  MONGO_URI: process.env.MONGO_URI || process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/evidencechain',
   JWT_SECRET: process.env.JWT_SECRET || 'evidencechain_dev_secret_key',
   JWT_EXPIRES_IN: process.env.JWT_EXPIRES_IN || '12h',
   UPLOAD_DIR,
